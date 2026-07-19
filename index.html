@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecoreyen Waites | Frontend Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAV BAR -->
+    <nav>
+        <div class="nav__container">
+            <div class="nav__logo">LW</div>
+            <ul class="nav__links">
+                <li><a href="#about-me" class="nav__link">About</a></li>
+                <li><a href="#projects" class="nav__link">Projects</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="about-me">
+        <div class="about-me__info-container">
+            <h1 class="hero__title">Hey! I'm Lecoreyen Waites 👋</h1>
+            <p class="hero__para">I'm a budding frontend software engineer learning modern web practices with Frontend Simplified. Welcome to my space!</p>
+            <a href="#contact" class="about-me__link">Let's connect</a>
+        </div>
+    </section>
+
+    <!-- TECH STACK SECTION -->
+    <section id="languages">
+        <div class="container">
+            <h2 class="section__title">Technology Stack</h2>
+            <div class="language__list">
+                <div class="language">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/HTML5_Badge.svg" alt="HTML Logo" class="language__img">
+                </div>
+                <div class="language">
+                    <img src="https://cdn.iconscout.com/icon/free/png-256/css-131-722685.png" alt="CSS Logo" class="language__img">
+                </div>
+                <div class="language">
+                    <img src="https://cdn.iconscout.com/icon/free/png-256/javascript-1-225993.png" alt="JavaScript Logo" class="language__img">
+                </div>
+                <div class="language">
+                    <img src="https://cdn.iconscout.com/icon/free/png-256/react-3-1175109.png" alt="React Logo" class="language__img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section__title">My Projects</h2>
+            <ul class="project__list">
+                <li class="project">
+                    <div class="project__wrapper">
+                        <div class="project__description">
+                            <h3 class="project__description--title">Car Sales Platform</h3>
+                            <p class="project__description--para">A responsive layout showcasing dynamic automobile cards built utilizing Flexbox layout systems.</p>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section__title">Contact Me</h2>
+            <form class="form">
+                <label for="name">Name</label>
+                <input type="text" id="name" required>
+                
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+                
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" required></textarea>
+                
+                <button type="submit" class="form__submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Lecoreyen Waites. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
